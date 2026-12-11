@@ -4,8 +4,8 @@ INACAP Sede Puente Alto - Seccion 102-4D
 ================================================================================
 
 INTEGRANTES DE LA DUPLA:
-- Constanza Victoria Andrea Llaulen Flores (Victor)
-- [Nombre y Apellido del segundo integrante]
+- Constanza Llaulén 
+
 
 --------------------------------------------------------------------------------
 1. HISTORIA Y OBJETIVO DEL JUEGO
