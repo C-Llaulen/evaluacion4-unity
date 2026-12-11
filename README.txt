@@ -3,7 +3,7 @@ EVALUACION SUMATIVA N°4 - INTERACCION E INTERFACES (TILE22)
 INACAP Sede Puente Alto - Seccion 102-4D
 ================================================================================
 
-INTEGRANTES DE LA DUPLA:
+
 - Constanza Llaulén 
 
 
