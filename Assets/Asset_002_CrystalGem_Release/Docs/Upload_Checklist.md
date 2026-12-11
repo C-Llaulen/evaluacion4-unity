@@ -1,0 +1,21 @@
+# Upload Checklist
+
+- Product title ready
+- Description ready
+- Tags ready
+- Thumbnail ready
+- Hero preview ready
+- Orthographic previews ready
+- Perspective previews ready
+- Turntable MP4 ready
+- Turntable GIF ready
+- BLEND included
+- FBX included
+- OBJ included
+- MTL included
+- GLB included
+- Texture set included
+- ZIP package ready
+- Category suggestion: 3D Models / Game Assets / Props
+- Price suggestion: 2-5 USD for single asset
+- Future bundle: Treasure Collection

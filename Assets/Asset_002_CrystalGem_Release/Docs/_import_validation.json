@@ -1,0 +1,39 @@
+{
+  "blend_open": "YES",
+  "fbx_import": "YES",
+  "obj_import": "YES",
+  "glb_import": "YES",
+  "object_found": "YES",
+  "material_found": "YES",
+  "issues": [],
+  "blend_vertices": 316,
+  "blend_triangles": 596,
+  "fbx_details": {
+    "label": "FBX",
+    "ok": true,
+    "mesh_count": 1,
+    "triangles": 596,
+    "materials": [
+      "MAT_CrystalBlue"
+    ]
+  },
+  "obj_details": {
+    "label": "OBJ",
+    "ok": true,
+    "mesh_count": 1,
+    "triangles": 596,
+    "materials": [
+      "MAT_CrystalBlue"
+    ]
+  },
+  "glb_details": {
+    "label": "GLB",
+    "ok": true,
+    "mesh_count": 1,
+    "triangles": 596,
+    "materials": [
+      "MAT_CrystalBlue"
+    ]
+  },
+  "status": "PASS"
+}
